@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class ApiService {
-  Future?> buscarCep(String cep) async {
+  Future<Map<String, dynamic>?> buscarCep(String cep) async {
     final cepLimpo = cep.replaceAll(RegExp(r'[^0-9]'), '');
     if (cepLimpo.length != 8) return null;
 
@@ -17,7 +17,7 @@ class ApiService {
     return null;
   }
 
-  Future?> buscarClima(double lat, double lon) async {
+  Future<Map<String, dynamic>?> buscarClima(double lat, double lon) async {
     final url = Uri.parse(
       'https://api.open-meteo.com/v1/forecast?latitude=$lat&longitude=$lon&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m',
     );

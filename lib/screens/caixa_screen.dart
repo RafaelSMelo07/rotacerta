@@ -16,7 +16,7 @@ class _CaixaScreenState extends State<CaixaScreen> {
   String _tipoSelecionado = 'Ganho';
   String _cotacaoDolar = 'Carregando...';
 
-  final List> _movimentacoes = [];
+  final List<Map<String, dynamic>> _movimentacoes = [];
 
   @override
   void initState() {

@@ -17,7 +17,7 @@ class _CepScreenState extends State<CepScreen> {
   bool _carregando = false;
   String? _mensagemErro;
 
-  final List> _listaEntregas = [];
+  final List<Map<String, dynamic>> _listaEntregas = [];
 
   void _consultarCep() async {
     FocusScope.of(context).unfocus();
