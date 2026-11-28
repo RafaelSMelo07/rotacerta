@@ -4,10 +4,11 @@
 Projeto semestral desenvolvido para a disciplina de **Programação para Dispositivos Móveis** da Universidade Municipal de São Caetano do Sul (USCS), ministrada pelo Prof. Me. Raphael Lopes de Souza.
 
 ## Integrantes do Grupo
-- Rafael da Silva Melo - RA
-- Integrante 2 - RA
-- Integrante 3 - RA
-
+- Rafael da Silva Melo
+- Nicolas Henrique Mendes
+- Miguel Varjão
+- Leonardo de Paula
+- 
 ## Objetivo do Projeto
 Auxiliar motoboys e entregadores autônomos na rotina diária de trabalho, reunindo em uma interface simples três ferramentas práticas: conferência rápida de endereços por CEP com lista de paradas do dia, monitoramento climático com alerta de segurança para a região de destino e fechamento de caixa diário com extrato de ganhos e custos de combustível.
 
